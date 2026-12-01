@@ -1,0 +1,16 @@
+# Compiled binaries have no extension and arbitrary names (part1, p2, ...),
+# so ignore everything and whitelist what should be tracked.
+*
+!*/
+
+!.gitignore
+!*.cpp
+!*.hpp
+!*.h
+!*.txt
+!*.md
+!Makefile
+!CMakeLists.txt
+
+# Puzzle inputs should not be published
+input.txt
